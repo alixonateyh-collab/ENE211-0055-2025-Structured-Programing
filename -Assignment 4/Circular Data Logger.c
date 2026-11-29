@@ -1,5 +1,6 @@
-int main()
-{
+#include <stdio.h>
+
+#define BUFFER_SIZE 5       // change to any size as needed
 
 /* Insert a new sample. head is the index where the NEXT value goes.
    When the buffer is full, this overwrites the oldest value. */
@@ -11,7 +12,7 @@ void insertSample(int buffer[], int *head, int *count, int value) {
     }
 }
 
-/* Print stored samples from oldest to newest. */
+// Print stored samples from oldest to newest.
 void printSamples(const int buffer[], int head, int count) {
     if (count == 0) {
         printf("Buffer is empty.\n");
@@ -49,7 +50,7 @@ int main() {
                 printSamples(buffer, head, count);
                 break;
             case 3:
-                printf("Goodbye!\n");
+                printf("Goodbye‍!\n");
                 break;
             default:
                 printf("Invalid option. Try again.\n");
